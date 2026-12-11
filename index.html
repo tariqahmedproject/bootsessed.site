@@ -3,67 +3,109 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bootsessed</title>
+<title>Bootsessed — Christmas Gift Boots, Curated Daily</title>
 <style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
     background: #faf6ef;
-    font-family: Georgia, 'Times New Roman', serif;
-    color: #3b2f2f;
-    margin: 0;
-    padding: 0;
-    line-height: 1.7;
+    color: #3b332a;
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.65;
   }
-  .wrap {
-    max-width: 640px;
+  main {
+    max-width: 680px;
     margin: 0 auto;
-    padding: 64px 24px;
+    padding: 72px 24px 56px;
     text-align: center;
   }
+  .mark {
+    font-size: 44px;
+    color: #8a2b2b;
+    letter-spacing: 2px;
+  }
   h1 {
-    font-size: 3rem;
-    letter-spacing: 0.04em;
-    margin-bottom: 0.4em;
+    font-size: 46px;
+    font-weight: normal;
+    letter-spacing: 1px;
+    margin: 10px 0 22px;
   }
-  p {
-    font-size: 1.1rem;
-    margin: 1em 0;
+  p.about {
+    font-size: 18px;
+    color: #57493a;
+    margin-bottom: 34px;
   }
-  .btn {
+  a.button {
     display: inline-block;
-    margin-top: 1.6em;
-    padding: 14px 32px;
-    background: #3b2f2f;
+    background: #8a2b2b;
     color: #faf6ef;
     text-decoration: none;
+    font-size: 17px;
+    padding: 13px 30px;
     border-radius: 999px;
-    font-size: 1.05rem;
+    letter-spacing: 0.4px;
+    margin: 4px;
   }
-  .btn:hover { opacity: 0.88; }
-  .meta {
-    margin-top: 3em;
-    font-size: 0.95rem;
-    color: #6b5d5d;
+  a.button:hover { background: #722222; }
+  a.button.secondary {
+    background: transparent;
+    color: #8a2b2b;
+    border: 1px solid #8a2b2b;
   }
-  .meta a { color: #3b2f2f; }
+  a.button.secondary:hover { background: #f6e8e8; }
+  .picks {
+    margin-top: 40px;
+  }
+  .picks h2 {
+    font-size: 24px;
+    font-weight: normal;
+    letter-spacing: 0.5px;
+    margin-bottom: 14px;
+  }
+  .picks p {
+    font-size: 16px;
+    color: #57493a;
+    margin-bottom: 18px;
+  }
   .disclosure {
-    margin-top: 2em;
-    font-size: 0.9rem;
+    margin-top: 38px;
+    font-size: 14px;
     font-style: italic;
-    color: #6b5d5d;
+    color: #8a7a66;
   }
+  footer {
+    margin-top: 56px;
+    padding-top: 22px;
+    border-top: 1px solid #e5dac8;
+    font-size: 15px;
+    color: #57493a;
+  }
+  footer a { color: #8a2b2b; }
+  footer p { margin: 4px 0; }
 </style>
 </head>
 <body>
-<div class="wrap">
+<main>
+  <div class="mark">B</div>
   <h1>Bootsessed</h1>
-  <p>Bootsessed is a boots-niche Pinterest publishing project. We curate Chelsea boots, knee-high boots, winter and snow boots, and men's boots — plus hand-picked Amazon finds worth your feet.</p>
-  <p>Follow along for seasonal roundups, styling ideas, and honest boot picks, published daily to Pinterest.</p>
-  <a class="btn" href="https://www.pinterest.com/bootsessed/">Follow on Pinterest</a>
-  <div class="meta">
-    <p>Contact: <a href="mailto:tariqacc30@tokmail.net">tariqacc30@tokmail.net</a></p>
-    <p><a href="privacy.html">Privacy Policy</a></p>
+  <p class="about">
+    Bootsessed is a Pinterest publishing project devoted to Christmas gift boots —
+    cozy winter boots, snow boots, Chelsea boots, and warm styles for her and him.
+    We share seasonal gift ideas and carefully chosen Amazon finds to help you pick
+    the perfect pair for everyone on your list.
+  </p>
+  <a class="button" href="https://www.pinterest.com/bootsessed/">Visit our Pinterest profile</a>
+  <div class="picks">
+    <h2>Shop Our Picks on Amazon</h2>
+    <p>Browse the boots we feature — women's winter boots, Christmas gift boots and men's winter boots, hand-picked on Amazon.</p>
+    <a class="button secondary" href="https://www.amazon.com/s?k=womens+winter+boots&tag=tariqavenue-20" rel="nofollow sponsored">Women's Winter Boots</a>
+    <a class="button secondary" href="https://www.amazon.com/s?k=christmas+gift+boots&tag=tariqavenue-20" rel="nofollow sponsored">Christmas Gift Boots</a>
+    <a class="button secondary" href="https://www.amazon.com/s?k=mens+winter+boots&tag=tariqavenue-20" rel="nofollow sponsored">Men's Winter Boots</a>
   </div>
   <p class="disclosure">As an Amazon Associate we earn from qualifying purchases.</p>
-</div>
+  <footer>
+    <p>Contact: <a href="mailto:tariqacc30@tokmail.net">tariqacc30@tokmail.net</a></p>
+    <p><a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+</main>
 </body>
 </html>
